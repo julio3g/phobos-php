@@ -7,11 +7,11 @@ Projeto Final de **Programação II** — UNOESC, Campus de Videira (Ciência da
 
 ## Integrantes
 
-| Nome | Responsabilidades |
-| --- | --- |
-| _(preencher)_ | |
-| _(preencher)_ | |
-| _(preencher)_ | |
+| Nome |
+| --- |
+| Maikelen Pasquali |
+| Luiza T. Danielli |
+| Alison Civiero |
 
 ## Problema e objetivo
 
