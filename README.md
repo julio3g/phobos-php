@@ -9,6 +9,7 @@ Projeto Final de **Programação II** — UNOESC, Campus de Videira (Ciência da
 
 | Nome |
 | --- |
+| Julio Cesar Orso |
 | Maikelen Pasquali |
 | Luiza T. Danielli |
 | Alison Civiero |
